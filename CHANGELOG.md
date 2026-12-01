@@ -1,5 +1,13 @@
 # 변경 이력
 
+## [0.19.1] - 2026-12-01
+
+이슈 [#12](https://github.com/dincal/agent_logbook/issues/12)
+
+### 바뀜
+
+- `logbook:builder`(medium)와 `logbook:builder-deep`(high)이 세션 모델 대신 Opus로 돕니다. 세션이 Fable이면 트랙 비용이 약 2.5배 들고 느려졌기 때문입니다. 세션이 Sonnet이어도 builder는 Opus로 뜹니다. Claude Code가 아닌 하네스는 그대로입니다.
+
 ## [0.19.0] - 2026-11-06
 
 이슈 [#10](https://github.com/dincal/agent_logbook/issues/10) · PR [#11](https://github.com/dincal/agent_logbook/pull/11)
