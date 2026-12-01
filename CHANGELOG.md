@@ -2,7 +2,7 @@
 
 ## [0.19.1] - 2026-12-01
 
-이슈 [#12](https://github.com/dincal/agent_logbook/issues/12)
+이슈 [#12](https://github.com/dincal/agent_logbook/issues/12) · PR [#13](https://github.com/dincal/agent_logbook/pull/13)
 
 ### 바뀜
 
