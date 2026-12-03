@@ -28,9 +28,9 @@ There is no template for what a page shows. Read the change and pick the picture
 The briefing page (`/brief`) is a stack of slides that the reader scrolls down through. Only the frame is fixed; what each slide shows is still designed for the issue.
 
 - Each slide is a wide sheet, about 16:9 at full width (1280 by 720 pixels), stacked one under another with a gap. It may grow taller when its picture needs the room, and on a narrow screen it drops the ratio and fits its content.
-- One message per slide: a headline sentence that states the point, then one picture that shows it. A slide with nothing to draw holds the headline and a short list; do not draw a picture only to fill it.
+- One message per slide: a headline sentence that states the point, then one picture that shows it. A slide with nothing to draw holds the headline and a short list; do not draw a picture only to fill it. A case on a risk or 판단 필요 slide is shown in its picture, with the example as a one-line caption.
 - Number each slide (3 / 9). Add no buttons, arrows or keys to move between slides; scrolling is the way through.
-- Keep the deck to about 12 slides. The Slack copy is one full-height image, and `scripts/snapshot.py` cuts it at 16000 pixels, so a longer deck loses its last slides (the acceptance criteria and 판단 필요).
+- Keep the deck to about 12 slides. Twelve slides of 720 pixels fill about 9000; the rest is room for slides that grow taller. The Slack copy is one full-height image, and `scripts/snapshot.py` cuts it at 16000 pixels, so a deck past that loses its last slides (the acceptance criteria and 판단 필요).
 - Order: the conclusion and the request first, then what changes, the main flow, the decisions, the risks and 판단 필요, and the acceptance criteria last. A topic that needs two slides gets two.
 
 ## The debriefing page stays one page

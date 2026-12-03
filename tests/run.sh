@@ -862,7 +862,7 @@ expect "brief takes a /discuss summary's decisions as the user's own" grep -q 'c
 expect "diagram kit reference exists" test -s "$ROOT/templates/diagram-kit.md"
 expect "reviewer agent checks docs/system against the code" grep -q 'docs/system/' "$ROOT/agents/reviewer.md"
 W="$ROOT/templates/writing.md"
-expect "writing guide sets the reader: a computer-science graduate new to the project" grep -q "computer-science bachelor's degree" "$W"
+expect "writing guide keeps the computer-science graduate reader for text agents mostly read" grep -q "computer-science bachelor's degree" "$W"
 expect "writing guide carries the picture rules" bash -c "grep -q 'whatever a picture can show' '$W' && grep -q 'Do not force an ERD or a flowchart' '$W' && grep -q 'every table' '$W'"
 expect "writing guide: markdown holds no HTML, and model calls show the model and the prompt" bash -c "grep -q 'Markdown files hold no HTML' '$W' && grep -q 'names the model and gives the gist of the prompt' '$W'"
 K="$ROOT/templates/diagram-kit.md"
@@ -884,7 +884,7 @@ B="$ROOT/templates/session-rules.md"
 expect "no rule block template; the rules come from session-rules.md" bash -c "test ! -e '$ROOT/templates/agents-block.md' && ! grep -q 'logbook:begin' '$B' && head -1 '$B' | grep -qF '(플러그인 v{version})'"
 expect "rule block asks about every decision that is the user's, with the question tool and the questions guide" bash -c "grep -q '^- \*\*사용자가 정할 것은 묻는다.\*\*' '$B' && grep -q '도메인 규칙과 예외 상황, 득실이 있는 기술 선택' '$B' && grep -q '사용자가 신경 쓰지 않을 조정값은 정한 뒤 그렇게 표시한다' '$B' && grep -q '서로 다르면 고르지 않고 묻는다' '$B' && grep -q '질문 도구(Claude Code의 AskUserQuestion)' '$B' && grep -q '{plugin_root}/templates/questions.md' '$B'"
 expect "rule block: the question rule comes first" bash -c "grep -m1 '^- \*\*' '$B' | grep -q '사용자가 정할 것은 묻는다'"
-expect "rule block sets the reader and the picture rules" bash -c "grep -q '컴퓨터공학 학부' '$B' && grep -q 'ERD와 흐름도는 억지로 그리지 않' '$B' && grep -q '모든 테이블' '$ROOT/templates/docs-rules.md'"
+expect "rule block keeps the computer-science graduate reader for agent-read docs, and the picture rules" bash -c "grep -q '컴퓨터공학 학부' '$B' && grep -q 'ERD와 흐름도는 억지로 그리지 않' '$B' && grep -q '모든 테이블' '$ROOT/templates/docs-rules.md'"
 expect "rule block points at docs/system, /sync and /design" bash -c "grep -q 'docs/system/' '$B' && grep -q '/sync' '$B' && grep -q '/design' '$B'"
 expect "rule block no longer demands a flowchart and an ERD in every briefing" bash -c "! grep -q 'ERD 변화(없으면' '$B'"
 expect "rule block keeps HTML out of markdown and details model calls" bash -c "grep -q 'md 파일에는 HTML을 넣지 않고' '$B' && grep -q 'AI 모델을 부르는 단계' '$B'"
@@ -1626,7 +1626,7 @@ expect "briefing guide: the snapshot limit the guide names matches snapshot.py" 
 expect "briefing guide: the debriefing page stays one long page, not slides" in_section "$BP" '## The debriefing page stays one page' 'is one long page, not slides'
 expect "briefing guide: page words follow the people reader of the writing guide" grep -q 'Write the words by `templates/writing.md` for its people reader' "$BP"
 expect "writing guide: people read plain words with as few trade terms as possible" in_section "$W" '## The reader' 'knows the trade'"'"'s terms but would rather not see them' 'Use as few terms as you can' 'chat messages (questions included)'
-expect "writing guide: docs/system and the plan doc outside its brief block keep the technical reader" in_section "$W" '## The reader' 'Text that mostly agents read keeps a more technical reader' 'the project docs (`docs/system/`' 'the plan doc outside its brief block'
+expect "writing guide: docs/system and the plan doc outside its brief and debrief blocks keep the technical reader" in_section "$W" '## The reader' 'Text that mostly agents read keeps a more technical reader' 'the project docs (`docs/system/`' 'the plan doc outside its brief and debrief blocks'
 expect "writing guide: a case is shown by the situation that brings it about, an imagined example allowed" in_section "$W" '## Rules' 'Describe a case by the situation that brings it about' 'The example may be imagined'
 expect "questions guide: questions show the situation with an example before asking" in_section "$Q" '## How to ask' 'each case shown by the situation that brings it about' 'an imagined one is fine'
 expect "questions guide: checker items are rewritten before they are asked" in_section "$Q" '## Independent check' "rather than in the checker's words"
