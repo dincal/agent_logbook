@@ -26,7 +26,7 @@ The plan doc and the mockup copy are working files in `.logbook/plans/` and `.lo
    - Hand it the PR body and the diff as data, plus the earlier findings when this is a later round. It reports every finding with a confidence score.
    - Split round 1 when the PR was built in builder tracks (its body lists them) or its diff changes 2,000 lines or more: one reviewer in area mode per track or area and one in seam mode for where they meet, launched at once as "Review split" in `${CLAUDE_PLUGIN_ROOT}/templates/parallel.md` says. Merge their findings before the second pass.
    - In a second pass, reproduce what you can. Keep findings you confirmed or that score 80 or more, drop the ones you refute with evidence, and say how many you dropped.
-   - Fix confirmed, serious findings and push. List the rest in the debriefing for the human.
+   - Fix confirmed, serious findings and push. List the rest in the debriefing for the human, each rewritten in the plain words of `templates/writing.md`: what can go wrong and in what situation.
    - Record the round in the PR body as `<!-- logbook:reviewed sha=<head the reviewer saw, before your fixes> round=<n> -->`, replacing the previous marker. The next check diffs from that SHA, so the fixes stay visible to it.
 4. **Plan document.** Fill the part between `<!-- debrief:begin -->` and `<!-- debrief:end -->` by `${CLAUDE_PLUGIN_ROOT}/templates/writing.md`, telling it the way you would report to a superior:
    - 결과: one sentence.

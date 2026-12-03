@@ -60,7 +60,7 @@ A change that one sentence fully describes (a typo, a rename, a small config twe
    - The plan doc holds no HTML: draw with `mermaid` and compare with tables.
    - When the change adds or alters a call to an LLM or another AI model, its picture names the model and gives the gist of the prompt: what goes in, what the model is asked, what comes back.
    - Never force an ERD or a flowchart. Always include the main logic flow the change adds or alters, and an ERD of any database schema change.
-7. **Briefing page.** Build the page as `${CLAUDE_PLUGIN_ROOT}/templates/briefing.md` says: designed for this issue, pictures over text, controls and motion only where the content needs them, the approved screens inside it when step 4 ran. On Claude Code, publish it as an Artifact and keep the link; where publishing is unavailable, use the local file path as the link.
+7. **Briefing page.** Build the page as `${CLAUDE_PLUGIN_ROOT}/templates/briefing.md` says: a deck of slides scrolled top to bottom, one message per slide in plain words, designed for this issue, pictures over text, controls and motion only where the content needs them, the approved screens inside it when step 4 ran. On Claude Code, publish it as an Artifact and keep the link; where publishing is unavailable, use the local file path as the link.
 8. **Link.**
    - Put the page link in the plan doc header.
    - Rewrite the issue body as the text briefing from the brief block (요약, what changes, 주요 결정, risks, acceptance criteria) with the page link. Read the body first, since an edit replaces it whole: when someone else wrote it, keep their text under `## 원래 요청` at the end, and keep `## 합친 이슈` and `## 타겟 브랜치` sections as they are.

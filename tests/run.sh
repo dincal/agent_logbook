@@ -1615,6 +1615,26 @@ if [ $rc -eq 0 ] && [ -n "$P77" ] && [ -z "$(mfield 77 kind)" ] && [ "$(slog '(l
 expect "debrief opens a PR thread with slack.sh thread <pr> and posts close --outcome merged for issue-less PRs" bash -c "f='$ROOT/skills/debrief/SKILL.md'; grep -q 'slack.sh thread <pr>' \"\$f\" && grep -q -e 'close --outcome merged' \"\$f\""
 kill "$SLACK_PID" 2>/dev/null
 
+# ---------------------------------------------------------------- plain-word slides (0.20)
+BP="$ROOT/templates/briefing.md"
+W="$ROOT/templates/writing.md"
+Q="$ROOT/templates/questions.md"
+R="$ROOT/templates/session-rules.md"
+expect "briefing guide: the briefing page is a deck of slides scrolled top to bottom, one message per slide" in_section "$BP" '## The briefing page is a deck of slides' 'about 16:9 at full width' 'One message per slide' 'Add no buttons, arrows or keys to move between slides' 'scrolling is the way through'
+expect "briefing guide: the deck stays within about 12 slides so the Slack image keeps its end" in_section "$BP" '## The briefing page is a deck of slides' 'Keep the deck to about 12 slides' 'cuts it at 16000 pixels'
+expect "briefing guide: the snapshot limit the guide names matches snapshot.py" grep -qx 'MAX_HEIGHT = 16000' "$ROOT/scripts/snapshot.py"
+expect "briefing guide: the debriefing page stays one long page, not slides" in_section "$BP" '## The debriefing page stays one page' 'is one long page, not slides'
+expect "briefing guide: page words follow the people reader of the writing guide" grep -q 'Write the words by `templates/writing.md` for its people reader' "$BP"
+expect "writing guide: people read plain words with as few trade terms as possible" in_section "$W" '## The reader' 'knows the trade'"'"'s terms but would rather not see them' 'Use as few terms as you can' 'chat messages (questions included)'
+expect "writing guide: docs/system and the plan doc outside its brief block keep the technical reader" in_section "$W" '## The reader' 'Text that mostly agents read keeps a more technical reader' 'the project docs (`docs/system/`' 'the plan doc outside its brief block'
+expect "writing guide: a case is shown by the situation that brings it about, an imagined example allowed" in_section "$W" '## Rules' 'Describe a case by the situation that brings it about' 'The example may be imagined'
+expect "questions guide: questions show the situation with an example before asking" in_section "$Q" '## How to ask' 'each case shown by the situation that brings it about' 'an imagined one is fine'
+expect "questions guide: checker items are rewritten before they are asked" in_section "$Q" '## Independent check' "rather than in the checker's words"
+expect "debrief: findings left for the human are rewritten in plain words" grep -q 'each rewritten in the plain words of `templates/writing.md`' "$ROOT/skills/debrief/SKILL.md"
+expect "brief: step 7 builds the briefing page as a deck of slides in plain words" grep -q 'a deck of slides scrolled top to bottom, one message per slide in plain words' "$ROOT/skills/brief/SKILL.md"
+expect "rules: people text in plain words with situation examples, agent-read docs keep the CS-graduate reader" bash -c "grep -q '실무 용어를 알지만 되도록 보고 싶지 않은 사람' '$R' && grep -q '상황 예시(지어낸 것이어도 된다)' '$R' && grep -q '주로 에이전트가 읽는 프로젝트 문서(\`docs/system/\`)와 계획 문서의 상세 부분은 컴퓨터공학 학부를 졸업했지만' '$R'"
+expect "rules: the briefing page is a vertical slide deck" grep -q '세로 슬라이드 화면(한 장에 결론 한 문장과 그림 하나' "$R"
+
 echo
 echo "$PASS passed, $FAIL failed"
 [ "$FAIL" -eq 0 ]

@@ -1,5 +1,14 @@
 # 변경 이력
 
+## [0.20.0] - 2026-12-03
+
+이슈 [#14](https://github.com/dincal/agent_logbook/issues/14) · PR [#15](https://github.com/dincal/agent_logbook/pull/15)
+
+### 바뀜
+
+- `/brief`의 브리핑 화면이 위아래로 이어진 슬라이드가 됩니다. 한 장에 결론 한 문장과 그림 하나를 담고, 넘기는 버튼 없이 스크롤로 보며, Slack 그림이 잘리지 않도록 대략 12장 이내로 줄입니다. `/debrief`의 결과 화면은 지금처럼 긴 페이지 한 장입니다.
+- 사람이 읽는 글(브리핑과 결과 화면, 이슈와 PR, 채팅과 질문, 계획 문서의 브리핑 블록)은 실무 용어를 되도록 쓰지 않는 쉬운 말로 씁니다. 질문과 위험은 "A인 경우 어떻게 할까요?" 대신 그 경우가 언제 생기는지 상황 예시로 보입니다. 주로 에이전트가 읽는 프로젝트 문서(`docs/system/`)와 계획 문서의 상세 부분은 기준이 그대로입니다.
+
 ## [0.19.1] - 2026-12-01
 
 이슈 [#12](https://github.com/dincal/agent_logbook/issues/12) · PR [#13](https://github.com/dincal/agent_logbook/pull/13)

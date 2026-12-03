@@ -33,6 +33,7 @@ The lenses help you spot items; they are not a form to fill in. An item that fit
 
 - Use the question tool whenever the answers can be listed (AskUserQuestion on Claude Code): 1 to 4 questions per call, 2 to 4 options each, the recommended option first with "(Recommended)", and a header of a word or two. Where there is no question tool, write numbered options in prose.
 - Put the context in the message before the call: the evidence, why the choice matters, and what each option leads to. The tool shows only short descriptions.
+- Write questions for the people reader of `templates/writing.md`: plain words, and each case shown by the situation that brings it about, with an example the user can picture (an imagined one is fine), before asking what should happen. Not "결제 중 이탈 시 주문 상태를 어떻게 할까요?" but "결제 창에서 카드 번호를 넣다가 창을 닫으면 주문이 \"결제 대기\"로 남습니다. 예를 들어 회원이 다른 카드를 찾으러 갔다가 돌아오지 않는 경우입니다. 이 주문을 어떻게 할까요?"
 - A domain question carries an own-answer option ("다른 생각이 있다") among its options, so it lists at most three answers of yours. When the answers are too open to list, ask in prose.
 - Ask in prose only when no options can be listed.
 - When the tool fails or rejects the call, ask the same question in prose at once.
@@ -44,7 +45,7 @@ The lenses help you spot items; they are not a form to fill in. An item that fit
 
 1. Spawn `logbook:checker` with every user message of the conversation verbatim, each question you asked with the user's exact answer, and the decision list split into the user's decisions, your own calls and tuning values. It cannot see the session, so paste them; never summarize them.
 2. It returns at most eight items, each a decision it thinks was guessed or missed, with a question and options. Check them: drop the ones the conversation or the code does settle, and say how many you dropped and why.
-3. Ask the rest as questions. Do not write an answer of your own into the plan instead.
+3. Ask the rest as questions, rewritten by "How to ask" above rather than in the checker's words. Do not write an answer of your own into the plan instead.
 4. Run it once more on what the answers changed, and only on that. What is still open after that goes to the user as it is; the check does not loop again.
 5. When the checker cannot run, go through the lenses once more yourself and say in the briefing that the independent check did not run.
 
