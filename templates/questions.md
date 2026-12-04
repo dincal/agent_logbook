@@ -46,7 +46,7 @@ The lenses help you spot items; they are not a form to fill in. An item that fit
 1. Spawn `logbook:checker` with every user message of the conversation verbatim, each question you asked with the user's exact answer, and the decision list split into the user's decisions, your own calls and tuning values. It cannot see the session, so paste them; never summarize them.
 2. It returns at most eight items, each a decision it thinks was guessed or missed, with a question and options. Check them: drop the ones the conversation or the code does settle, and say how many you dropped and why.
 3. Ask the rest as questions, rewritten by "How to ask" above rather than in the checker's words. Do not write an answer of your own into the plan instead.
-4. Run it once more on what the answers changed, and only on that. What is still open after that goes to the user without another check, rewritten as step 3 says; the check does not loop again.
+4. Run it once more on what the answers changed, and only on that. What is still open after that goes to the user without running the checker again, after you check it as step 2 says and rewrite it as step 3 says; the check does not loop again.
 5. When the checker cannot run, go through the lenses once more yourself and say in the briefing that the independent check did not run.
 
 ## Overlapping issues
