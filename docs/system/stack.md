@@ -1,4 +1,4 @@
-<!-- logbook:system sources=".claude-plugin/** hooks/** scripts/** templates/** tests/** agents/**" checked="2026-12-01" -->
+<!-- logbook:system sources=".claude-plugin/** hooks/** scripts/** templates/** tests/** agents/**" checked="2026-12-03" -->
 # 기술 스택
 
 ## 구성과 기술 스택
