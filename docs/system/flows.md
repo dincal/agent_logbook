@@ -1,4 +1,4 @@
-<!-- logbook:system sources="skills/** hooks/** agents/** templates/session-rules.md templates/docs-rules.md scripts/rulebook.sh scripts/worktree.sh templates/plan.md templates/parallel.md templates/questions.md templates/briefing.md templates/planner.md templates/slack.md templates/slack-app.yml templates/epic.md scripts/slack.sh scripts/slack.py scripts/slack_config.py scripts/snapshot.py" checked="2026-12-03" -->
+<!-- logbook:system sources="skills/** hooks/** agents/** templates/session-rules.md templates/docs-rules.md scripts/rulebook.sh scripts/worktree.sh templates/plan.md templates/parallel.md templates/questions.md templates/briefing.md templates/planner.md templates/slack.md templates/slack-app.yml templates/epic.md scripts/slack.sh scripts/slack.py scripts/slack_config.py scripts/snapshot.py" checked="2026-12-07" -->
 # 주요 흐름
 
 ## 흐름 목록
