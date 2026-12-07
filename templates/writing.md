@@ -21,7 +21,7 @@ Slack posts are read by planners too, so they say what people can do and leave o
 1. Lead with the conclusion, then give the reason. The first sentence of a section says what the reader should take away.
 2. Say one thing per sentence. Write complete sentences with their particles and endings. Do not stack nouns, and do not end Korean sentences in nouns or clipped endings (~함, ~임, ~필요).
 3. Keep every term a term. Explain a name that belongs to this project or to logbook the first time it appears, in a short parenthesis. In text people read, give a rarer term the same parenthesis and leave common terms and tool names alone; in text agents mostly read, common computer-science terms need no explanation and tool names get the parenthesis once.
-4. Keep shorthand invented along the way out of sentences, and English words dropped into Korean where a Korean word means the same: write "완료 조건 1", "묶음 1", "코드보다 뒤처진 문서" rather than `AC-1`, `W1`, `stale`. Terms of the trade are not shorthand: `glob`, `diff` and `CORS` stay. A table may use a short label when its header explains it.
+4. Keep shorthand invented along the way out of sentences, labels a tool or the work made up included: write "완료 조건 1", "묶음 1", "코드보다 뒤처진 문서" rather than `AC-1`, `W1`, or `stale` as `system-check`'s word for a doc behind the code. Terms of the trade are not shorthand: `glob`, `diff`, `CORS`, 머지 and 롤백 stay. A table may use a short label when its header explains it.
 5. Keep commands, paths and identifiers exact and in code format, even in plain text, and let the sentence say in plain words what they do, so a developer still knows what is meant.
 6. Use tables and lists to line items up, not to replace explanation. A bullet that states a fact is a full sentence.
 7. Write Korean that reads like Korean, not like a literal translation from English. Avoid physical verbs for abstract things (무너지다, 드러나다, 착지하다), phrases that announce what comes next (살펴보겠습니다, 분명히 하자면), feelings supplied for the reader (놀랍게도, 안타깝게도), emphasis that overstates (이것이 핵심입니다), and frequent em dashes.
@@ -43,5 +43,5 @@ Slack posts are read by planners too, so they say what people can do and leave o
 | 동시 수정 충돌 위험 | 두 사람이 같은 글을 거의 동시에 고치면, 나중에 저장한 사람의 내용만 남을 수 있습니다. |
 | 변경을 합치면(PR 머지) 브랜치(작업을 따로 쌓아 두는 갈래)를 지웁니다. | PR을 머지하면 브랜치를 지웁니다. |
 | 로그인할 때 브라우저 연락처를 저장합니다. | 로그인할 때 브라우저의 UserAgent를 저장합니다. |
-| 같은 요청이 두 번 와도 결과가 같아야 합니다. | 결제 API는 멱등성(같은 요청이 두 번 와도 결과가 한 번 보낸 것과 같은 성질)을 지켜야 합니다. |
-| W1 merge 후 T3 착수 | 묶음 1(함께 만드는 트랙 모음)을 합친 뒤 세 번째 트랙을 시작합니다. |
+| 결제 API는 멱등성을 지켜야 합니다. (덜 쓰는 용어를 풀지 않음) | 결제 API는 멱등성(같은 요청이 두 번 와도 결과가 한 번 보낸 것과 같은 성질)을 지켜야 합니다. |
+| W1 merge 후 T3 착수 | 묶음 1(동시에 만들어 한 번에 머지하는 작업 단위)을 머지한 뒤 세 번째 트랙(나눠 맡긴 작업 하나)을 시작합니다. |

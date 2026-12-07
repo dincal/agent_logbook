@@ -267,7 +267,7 @@ flowchart LR
       <div class="card">
         <div class="name">/logbook:debrief</div>
         <div class="when">PR 직후</div>
-        <p>완료 조건마다 증거를 모으고, 프로젝트 문서를 코드와 대조하고, 별도 리뷰어의 검토를 받은 뒤, 계획과 결과를 그림으로 비교한 결과 화면을 PR과 이슈에 링크합니다. 끝나면 머지·재리뷰·남은 지적 고치기·PR 열어두기 중 권장안을 이유와 함께 제시하고, 머지 방식(squash, merge commit)도 같은 질문에서 고르게 합니다. 트랙이 둘 이상이면 트랙별 커밋을 남기는 merge commit을 권합니다. 머지를 고르면 먼저 머지하고 머지됐는지 확인한 뒤, worktree(별도 작업 폴더)와 로컬 브랜치는 이슈 정리와 보고를 모두 마친 맨 끝에 지웁니다. <code>.logbook/worktrees/</code> 밖에서 작업했으면 그 폴더를 지울지도 같은 질문에서 묻습니다.</p>
+        <p>완료 조건마다 증거를 모으고, 프로젝트 문서를 코드와 대조하고, 별도 리뷰어의 검토를 받은 뒤, 계획과 결과를 그림으로 비교한 결과 화면을 PR과 이슈에 링크합니다. 끝나면 머지·재리뷰·남은 지적 고치기·PR 열어두기 중 권장안을 이유와 함께 제시하고, 머지 방식(squash, merge commit)도 같은 질문에서 고르게 합니다. 트랙이 둘 이상이면 트랙별 커밋을 남기는 merge commit을 권합니다. 머지를 고르면 먼저 머지하고 머지됐는지 확인한 뒤, worktree와 로컬 브랜치는 이슈 정리와 보고를 모두 마친 맨 끝에 지웁니다. <code>.logbook/worktrees/</code> 밖에서 작업했으면 그 폴더를 지울지도 같은 질문에서 묻습니다.</p>
         <dl><dt>예</dt><dd><code>/logbook:debrief</code> · <code>/logbook:debrief 57</code></dd></dl>
       </div>
       <div class="card">
@@ -290,7 +290,7 @@ flowchart LR
       </div>
     </div>
     <div class="callout"><strong>에픽을 버릴 때</strong> 명령은 없습니다. 하위 이슈나 에픽 전체를 버리고 싶으면 어느 단계에서든 채팅으로 요청합니다. 버릴 이슈, PR, 브랜치, worktree 목록을 커밋하지 않은 변경과 머지하지 않은 커밋 표시와 함께 보여 주고 한 번만 확인받습니다. 확인하면 PR을 닫고, 이슈를 닫고(not planned), 브랜치를 강제로 지웁니다. 머지한 하위 이슈는 닫힌 채 그대로 두며, 남의 이슈와 브랜치는 건드리지 않고 담당자를 멘션한 댓글만 남깁니다. 머지한 하위 이슈를 나중에 에픽에서 빼는 기능은 없습니다.</div>
-    <p class="sub">Claude Code에서 리뷰어와 독립 점검(<code>logbook:checker</code>)은 Opus 모델에 high effort, 코드 조사는 Sonnet 모델로 돕니다. 트랙은 <code>/brief</code>가 계획 문서의 트랙 그래프로 정하고 사람에게 묻지 않습니다. 독립 트랙이 둘 이상이면 나눠서 builder 에이전트(builder-fast는 Sonnet, builder와 builder-deep은 세션 모델과 상관없이 Opus)에 맡기는 것이 기본이고, 나누지 않으면 그래프에 이유를 한 줄 남깁니다. 트랙으로 만들었거나 2,000줄 이상인 PR은 영역별 리뷰어와 영역이 만나는 곳을 보는 리뷰어가 나눠 봅니다. 트랙마다 전체 테스트가 필요하면 원래 폴더의 <code>.logbook/worktrees/</code>에 git worktree(한 저장소를 여러 폴더에 동시에 checkout하는 git 기능)를 만들어 맡기고, 합친 뒤 바로 지웁니다. 그 밖에는 원래 폴더에서 브랜치만 바꿔 작업하고, 원래 폴더를 쓰면 안 될 이유(커밋하지 않은 변경, 그 폴더에서 돌아가는 서비스)가 보이면 worktree를 만들기 전에 묻습니다. 다른 하네스에서는 모두 세션 모델이 직접 합니다.</p>
+    <p class="sub">Claude Code에서 리뷰어와 독립 점검(<code>logbook:checker</code>)은 Opus 모델에 high effort, 코드 조사는 Sonnet 모델로 돕니다. 트랙은 <code>/brief</code>가 계획 문서의 트랙 그래프로 정하고 사람에게 묻지 않습니다. 독립 트랙이 둘 이상이면 나눠서 builder 에이전트(builder-fast는 Sonnet, builder와 builder-deep은 세션 모델과 상관없이 Opus)에 맡기는 것이 기본이고, 나누지 않으면 그래프에 이유를 한 줄 남깁니다. 트랙으로 만들었거나 2,000줄 이상인 PR은 영역별 리뷰어와 영역이 만나는 곳을 보는 리뷰어가 나눠 봅니다. 트랙마다 전체 테스트가 필요하면 원래 폴더의 <code>.logbook/worktrees/</code>에 git worktree를 만들어 맡기고, 합친 뒤 바로 지웁니다. 그 밖에는 원래 폴더에서 브랜치만 바꿔 작업하고, 원래 폴더를 쓰면 안 될 이유(커밋하지 않은 변경, 그 폴더에서 돌아가는 서비스)가 보이면 worktree를 만들기 전에 묻습니다. 다른 하네스에서는 모두 세션 모델이 직접 합니다.</p>
   </section>
 
   <!-- 05 -->
@@ -451,7 +451,7 @@ flowchart LR
           <tr><td>프로젝트 문서</td><td><code>docs/system/</code></td><td>sync, 구현하는 PR</td><td>코드가 바뀔 때마다</td></tr>
           <tr><td>업무 규칙 문서</td><td><code>docs/system/rules.md</code> (도메인 규칙이 있을 때만)</td><td>sync(처음, full) · brief(첫 규칙) · 규칙을 바꾸는 PR</td><td>도입할 때, 규칙을 정하거나 바꿀 때</td></tr>
           <tr><td>화면 시안 사본</td><td>로컬 <code>.logbook/designs/&lt;번호&gt;-&lt;slug&gt;/</code> (커밋하지 않음)</td><td>brief</td><td>시안 승인 뒤</td></tr>
-          <tr><td>브리핑 화면</td><td>Artifact 링크(claude.ai에 올리는 비공개 웹 페이지), 로컬 <code>.logbook/briefs/&lt;번호&gt;-brief.html</code>. 승인한 뒤에는 고치지 않음</td><td>brief</td><td>구현 전</td></tr>
+          <tr><td>브리핑 화면</td><td>Artifact 링크, 로컬 <code>.logbook/briefs/&lt;번호&gt;-brief.html</code>. 승인한 뒤에는 고치지 않음</td><td>brief</td><td>구현 전</td></tr>
           <tr><td>결과 화면</td><td>Artifact 링크, 로컬 <code>.logbook/briefs/&lt;번호&gt;-debrief.html</code></td><td>debrief</td><td>PR 직후</td></tr>
           <tr><td>핸드북</td><td>Artifact 링크, <code>overview.md</code> 머리말</td><td>sync · debrief</td><td>문서를 쓴 뒤, 머지 뒤</td></tr>
           <tr><td>logbook 표시와 로컬 상태</td><td><code>.logbook/</code> (git에서 제외. <code>config.json</code>이 있어야 hook이 동작)</td><td>rulebook · hook</td><td>clone마다, 수시로</td></tr>
