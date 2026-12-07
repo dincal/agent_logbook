@@ -65,7 +65,7 @@ OpenCode(안내만): `skills/` 아래 폴더를 각 하네스의 스킬 경로�
 
 계획 문서(브리핑과 결과 보고의 원본)와 승인된 화면 시안의 사본은 작업용 문서라 저장소에 두지 않습니다. 원래 checkout(git worktree가 아닌 처음 clone한 폴더)의 `.logbook/plans/<이슈 번호>-<slug>.md`, `.logbook/designs/<이슈 번호>-<slug>/`에 두고, 결정 이유는 PR 본문에 남깁니다.
 
-사람이 읽는 글(브리핑과 결과 화면, 이슈와 PR, 채팅과 질문, 계획 문서의 브리핑 블록과 결과 블록, 커밋 메시지)은 실무 용어를 되도록 쓰지 않는 쉬운 말로 쓰고, 어떤 경우를 말할 때는 언제 생기는지 상황 예시로 보입니다. 주로 에이전트가 읽는 프로젝트 문서와 계획 문서의 `## 상세`는 컴퓨터공학 학부를 졸업했지만 이 프로젝트는 모르는 사람을 기준으로 씁니다. md 파일에는 HTML을 넣지 않고 그림은 mermaid로 그리며, AI 모델 호출은 모델과 프롬프트 요지를 그림에 적습니다. 기준은 [templates/writing.md](templates/writing.md)와 [templates/diagram-kit.md](templates/diagram-kit.md)에 있습니다.
+사람이 읽는 글(브리핑과 결과 화면, 이슈와 PR, 채팅과 질문, 계획 문서의 브리핑 블록과 결과 블록, 커밋 메시지, 변경 이력, 사용 설명서, Slack 글)은 매끄러운 문장으로 쓰고, 어떤 경우를 말할 때는 언제 생기는지 상황 예시로 보입니다. UserAgent, PR, 캐시 같은 흔한 용어와 hook, Artifact 같은 도구 이름은 풀지 않고 그대로 쓰며, 멱등성처럼 덜 쓰는 용어만 처음 한 번 괄호로 풉니다. 용어를 뜻이 다른 말로 바꾸지 않습니다. 주로 에이전트가 읽는 프로젝트 문서와 계획 문서의 `## 상세`는 컴퓨터공학 학부를 졸업했지만 이 프로젝트는 모르는 사람을 기준으로 씁니다. md 파일에는 HTML을 넣지 않고 그림은 mermaid로 그리며, AI 모델 호출은 모델과 프롬프트 요지를 그림에 적습니다. 기준은 [templates/writing.md](templates/writing.md)와 [templates/diagram-kit.md](templates/diagram-kit.md)에 있습니다.
 
 ## 개발
 

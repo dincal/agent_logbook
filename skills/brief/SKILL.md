@@ -65,7 +65,7 @@ A change that one sentence fully describes (a typo, a rename, a small config twe
    - Put the page link in the plan doc header.
    - Rewrite the issue body as the text briefing from the brief block (요약, what changes, 주요 결정, risks, acceptance criteria) with the page link. Read the body first, since an edit replaces it whole: when someone else wrote it, keep their text under `## 원래 요청` at the end, and keep `## 합친 이슈` and `## 타겟 브랜치` sections as they are.
    - Comment on the issue with a three-line summary, the page link and the 판단 필요 items.
-   - Post the briefing to the thread: `slack.sh post <issue> brief --text <planner briefing> --page <main>/.logbook/briefs/<issue>-brief.html`. The text is the planner briefing `templates/planner.md` describes: user stories in plain words, no developer terms.
+   - Post the briefing to the thread: `slack.sh post <issue> brief --text <planner briefing> --page <main>/.logbook/briefs/<issue>-brief.html`. The text is the planner briefing `templates/planner.md` describes: user stories in plain words, common terms kept as they are.
    - Do not commit the plan doc.
 9. **Approval.**
    - First read the thread's new replies with `slack.sh replies <issue>` and handle them as `templates/slack.md` says: tell the user, and ask before any reply changes the plan.
