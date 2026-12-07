@@ -8,7 +8,7 @@ Everything people read is written for someone who works in software and knows th
 
 - Keep terms in common use as they are, untranslated and unexplained: UserAgent, 브랜치, PR, 머지, API, 캐시, 배포. When unsure whether a term is common, treat it as common.
 - A rarer term (멱등성, 낙관적 락) stays a term too: explain it in a short parenthesis the first time it appears.
-- Never replace a term with a word that means something else. When no plain word means exactly the same, keep the term: a browser's UserAgent is not its "연락처".
+- Never replace a term with a word that means something else: a browser's UserAgent is not its "연락처".
 - Write the names of Claude Code and git features (hooks, Artifacts, plan mode, subagents, git worktrees) as they are. Explain the names that belong only to logbook (트랙, 묶음, 계획 문서, 독립 점검, 원래 checkout) or to the project the first time they appear, and keep shorthand invented along the way out.
 - Plain words means sentences that read smoothly in one pass, not fewer terms: complete sentences, one point each, and cases shown by the situations that bring them about.
 
@@ -43,5 +43,5 @@ Slack posts are read by planners too, so they say what people can do and leave o
 | 동시 수정 충돌 위험 | 두 사람이 같은 글을 거의 동시에 고치면, 나중에 저장한 사람의 내용만 남을 수 있습니다. |
 | 변경을 합치면(PR 머지) 브랜치(작업을 따로 쌓아 두는 갈래)를 지웁니다. | PR을 머지하면 브랜치를 지웁니다. |
 | 로그인할 때 브라우저 연락처를 저장합니다. | 로그인할 때 브라우저의 UserAgent를 저장합니다. |
-| 결제 API는 멱등성을 지켜야 합니다. (덜 쓰는 용어를 풀지 않음) | 결제 API는 멱등성(같은 요청이 두 번 와도 결과가 한 번 보낸 것과 같은 성질)을 지켜야 합니다. |
+| 결제 API는 멱등성을 지켜야 합니다. | 결제 API는 멱등성(같은 요청이 두 번 와도 결과가 한 번 보낸 것과 같은 성질)을 지켜야 합니다. |
 | W1 merge 후 T3 착수 | 묶음 1(동시에 만들어 한 번에 머지하는 작업 단위)을 머지한 뒤 세 번째 트랙(나눠 맡긴 작업 하나)을 시작합니다. |
