@@ -4,26 +4,21 @@ Every Slack post logbook makes is read by planners and other people who do not w
 
 ## The reader
 
-A planner who knows the product and its users well and knows nothing about how it is built.
+A planner who knows the product and its users well, and the terms in common use around software work (PR, 머지, 배포, 서버, API, 캐시, 앱 버전), but not how this product is built.
 
 - They think in people and what those people can do: a member signs up, an admin approves a refund.
-- They do not know code, files, commands, git, pull requests, reviews, tests by name, APIs, databases, agents, waves or tracks, and they should not need to.
+- They do not know the code: file and function names, commands, review rounds, test names, or logbook's tracks and waves. They should not need to.
 - They read Slack on a phone between meetings: short lines, the point first.
 - They cannot open GitHub. Everything they need is in the Slack text itself; a link is never the only place something is said.
 
 ## Rules
 
 1. Say what a person can do, see or decide, not how the system does it. "회원은 비밀번호를 잊어도 이메일로 다시 만들 수 있습니다", not "reset 토큰 API를 추가합니다".
-2. Leave out developer words. Replace them with what they mean for the user, or drop them:
+2. Keep terms as `templates/writing.md` says: terms in common use stay as they are, a rarer term gets a short parenthesis the first time, and no term is swapped for a word that means something else. Leave out what a planner does not need, or say what it means for the user:
 
-   | Developer word | Write instead |
+   | Keep as it is | Leave out, or say what it means for the user |
    |---|---|
-   | API, endpoint, DB, 테이블, 스키마 | 저장하는 정보, 화면, 기능의 이름 |
-   | PR, 머지, 브랜치, 커밋 | 반영, 합치기 전 마지막 확인 |
-   | 코드 리뷰, 리뷰 회차, 지적 | (drop it) |
-   | 테스트 통과, e2e, CI | 확인을 마쳤습니다 |
-   | 트랙, 묶음, 에이전트, 빌드 | 부분, 단계 |
-   | 버그, 예외, 에러 처리 | 이럴 때는 이렇게 됩니다 |
+   | PR, 머지, 배포, 서버, API, 캐시, 로그인, 앱 버전, UserAgent | file and function names, commands, review rounds and findings, test commands and test names, logbook's tracks, waves and agents |
 
 3. Developer links (the PR, the issue) go in one last line, `개발자용: <link>`, never in the body.
 4. Write full Korean sentences in the polite report tone (~합니다). Short sentences, one point each. No emoji in the text (the script puts each stage's icon in the title), no exaggeration.
@@ -105,7 +100,7 @@ One to three sentences each, the same plain words. Examples:
 - 중단: 만들지 않기로 했습니다. 같은 기능이 이미 있어서입니다.
 - 개발 끝 (posted once): 비밀번호 찾기가 모두 만들어졌고 확인을 마쳤습니다.
 - 확인할 결과: 실제로 눌러 본 화면입니다. 3번째 그림에서 만료 안내가 보여야 합니다.
-- 마지막 확인: 만든 내용을 합치기 전에 마지막으로 확인하고 있습니다.
-- 반영 완료: 반영을 마쳤습니다. 다음 배포부터 쓸 수 있습니다.
-- 진행 소식 (큰 작업 안의 한 건): #13 비밀번호 찾기가 큰 작업에 모였습니다. 제품에는 큰 작업이 끝날 때 들어갑니다.
+- 마지막 확인: PR을 머지하기 전에 마지막으로 확인하고 있습니다.
+- 반영 완료: PR을 머지했습니다. 다음 배포부터 쓸 수 있습니다.
+- 진행 소식 (에픽 안의 한 건): #13 비밀번호 찾기가 에픽에 머지되었습니다. 제품에는 에픽이 끝날 때 들어갑니다.
 - 피드백 반영: 진행 중에 바뀐 것을 한 줄씩, 무엇을 요청했고 무엇이 달라졌는지 씁니다.

@@ -1,5 +1,14 @@
 # 변경 이력
 
+## [0.20.1] - 2026-12-07
+
+이슈 [#16](https://github.com/dincal/agent_logbook/issues/16) · PR [#17](https://github.com/dincal/agent_logbook/pull/17)
+
+### 바뀜
+
+- 사람이 읽는 글에서 UserAgent, PR, 캐시 같은 흔한 용어와 hook, Artifact 같은 도구 이름을 번역하거나 풀지 않고 그대로 씁니다. 멱등성처럼 덜 쓰는 용어만 처음 한 번 괄호로 풀고, 용어를 뜻이 다른 말로 바꾸지 않습니다. 0.20.0의 "용어를 되도록 쓰지 않는다" 규칙 때문에 에이전트가 UserAgent를 "연락처"로 옮겨 적는 일이 생겼습니다. 프로젝트 문서(`docs/system/`)와 계획 문서의 상세 부분은 기준이 그대로입니다.
+- Slack 글도 PR, 배포 같은 흔한 용어를 그대로 쓰고, 파일 이름, 명령, 리뷰 회차처럼 기획자에게 필요 없는 내용만 뺍니다.
+
 ## [0.20.0] - 2026-12-03
 
 이슈 [#14](https://github.com/dincal/agent_logbook/issues/14) · PR [#15](https://github.com/dincal/agent_logbook/pull/15)

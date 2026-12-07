@@ -15,7 +15,7 @@ How `/brief` and `/debrief` show a plan and its result to the person who approve
 
 There is no template for what a page shows. Read the change and pick the pictures that explain it best: a before-and-after of a flow, the work laid out on a timeline, a decision tree for a new rule, a state diagram, an ERD of the changed tables, the approved screen mockups, a small mock of a command's output. Two issues rarely need the same page.
 
-- Write the words by `templates/writing.md` for its people reader: plain words, as few trade terms as you can, and a case shown by the situation that brings it about.
+- Write the words by `templates/writing.md` for its people reader: smooth sentences, common terms kept as they are, and a case shown by the situation that brings it about.
 - Keep text short: a headline that states its point, labels and short captions. Paragraphs belong in the chat and the issue body.
 - A static picture is the default. Use buttons, toggles or motion only when the content cannot be shown without them; a page full of controls or animation reads as decoration.
 - Draw with HTML, CSS or inline SVG built from the page's own color tokens, or with mermaid where it fits. Show a model call with its model, effort and the gist of its prompt (what goes in, what it is asked, what comes back), as `templates/diagram-kit.md` says.
